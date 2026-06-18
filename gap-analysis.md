@@ -1,7 +1,7 @@
 # GAP Analysis — Unit test generation bằng GPT-4 (zero-shot) cho hàm Java/Python ở cyclomatic complexity trung bình
 Evidence table: N = 9 paper | Ngày: 2026-06-09 | Ngưỡng GAP-S = ceil(0.4×9) = 4 paper
 
-> Nguồn GAP: `gap_statement.md`. File này bổ sung 2 phần còn thiếu theo checklist: **bảng kiểm tra phản chứng** và **feasibility check**.
+> Nguồn GAP: `gap-statement.md`. File này bổ sung 2 phần còn thiếu theo checklist: **bảng kiểm tra phản chứng** và **feasibility check**.
 
 ## Bảng GAP
 
